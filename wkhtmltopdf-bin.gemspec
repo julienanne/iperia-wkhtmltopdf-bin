@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = "wkhtmltopdf-bin"
-  s.version     = "0.12.13"
+  s.version     = "0.12.6.1"
   s.date        = "2016-11-07"
   s.summary     = "wkhtmltopdf binary"
   s.description = "Gem for amd64 wkhtmltopdf binary"
